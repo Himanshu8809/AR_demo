@@ -1,0 +1,122 @@
+{
+  "hash": "4b37ceb5",
+  "browserHash": "967ba395",
+  "optimized": {
+    "react": {
+      "src": "../../react/index.js",
+      "file": "react.js",
+      "fileHash": "6f43c09a",
+      "needsInterop": true
+    },
+    "react-dom": {
+      "src": "../../react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "9f955644",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "d33fb793",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "32a93f62",
+      "needsInterop": true
+    },
+    "@tensorflow-models/face-landmarks-detection": {
+      "src": "../../@tensorflow-models/face-landmarks-detection/dist/face-landmarks-detection.esm.js",
+      "file": "@tensorflow-models_face-landmarks-detection.js",
+      "fileHash": "439fa4e0",
+      "needsInterop": false
+    },
+    "@tensorflow/tfjs-backend-webgl": {
+      "src": "../../@tensorflow/tfjs-backend-webgl/dist/index.js",
+      "file": "@tensorflow_tfjs-backend-webgl.js",
+      "fileHash": "dae87968",
+      "needsInterop": false
+    },
+    "@tensorflow/tfjs-converter": {
+      "src": "../../@tensorflow/tfjs-converter/dist/index.js",
+      "file": "@tensorflow_tfjs-converter.js",
+      "fileHash": "dab00c74",
+      "needsInterop": false
+    },
+    "@tensorflow/tfjs-core": {
+      "src": "../../@tensorflow/tfjs-core/dist/index.js",
+      "file": "@tensorflow_tfjs-core.js",
+      "fileHash": "0068b061",
+      "needsInterop": false
+    },
+    "react-dom/client": {
+      "src": "../../react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "2fb2c810",
+      "needsInterop": true
+    },
+    "react-webcam": {
+      "src": "../../react-webcam/dist/react-webcam.js",
+      "file": "react-webcam.js",
+      "fileHash": "4c5f0259",
+      "needsInterop": true
+    },
+    "three": {
+      "src": "../../three/build/three.module.js",
+      "file": "three.js",
+      "fileHash": "75e9e4b3",
+      "needsInterop": false
+    },
+    "three/examples/jsm/loaders/GLTFLoader.js": {
+      "src": "../../three/examples/jsm/loaders/GLTFLoader.js",
+      "file": "three_examples_jsm_loaders_GLTFLoader__js.js",
+      "fileHash": "6f18f435",
+      "needsInterop": false
+    },
+    "three/examples/jsm/loaders/GLTFLoader": {
+      "src": "../../three/examples/jsm/loaders/GLTFLoader.js",
+      "file": "three_examples_jsm_loaders_GLTFLoader.js",
+      "fileHash": "88492115",
+      "needsInterop": false
+    },
+    "@mediapipe/face_mesh": {
+      "src": "../../@mediapipe/face_mesh/face_mesh.js",
+      "file": "@mediapipe_face_mesh.js",
+      "fileHash": "0ff98260",
+      "needsInterop": true
+    },
+    "@mediapipe/camera_utils": {
+      "src": "../../@mediapipe/camera_utils/camera_utils.js",
+      "file": "@mediapipe_camera_utils.js",
+      "fileHash": "ac3d908f",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-W53F6TMO": {
+      "file": "chunk-W53F6TMO.js"
+    },
+    "chunk-LPIT5QY6": {
+      "file": "chunk-LPIT5QY6.js"
+    },
+    "chunk-CAKAZ3LU": {
+      "file": "chunk-CAKAZ3LU.js"
+    },
+    "chunk-YBWP4ZS4": {
+      "file": "chunk-YBWP4ZS4.js"
+    },
+    "chunk-EGRNE5EW": {
+      "file": "chunk-EGRNE5EW.js"
+    },
+    "chunk-64CMEITG": {
+      "file": "chunk-64CMEITG.js"
+    },
+    "chunk-CCYTLQS2": {
+      "file": "chunk-CCYTLQS2.js"
+    },
+    "chunk-5WWUZCGV": {
+      "file": "chunk-5WWUZCGV.js"
+    }
+  }
+}
